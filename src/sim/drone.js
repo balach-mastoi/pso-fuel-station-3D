@@ -141,6 +141,12 @@ function step(s, cmd, dt, env) {
   { const m = Math.hypot(dvx, dvz); if (m > vCap) { dvx *= vCap / m; dvz *= vCap / m; } }
   dvy = clamp(dvy, -(s.phase === 'rth' ? 3 : M.vDown), s.phase === 'rth' ? 4 : M.vUp);
 
+  /* soft limits: brake in time for the geofence and the ceiling */
+  {
+    const F = L.fence, a = M.acc * 0.8, cx = L.centre.x, cz = L.centre.z, vm = (d) => Math.sqrt(2 * a * Math.max(0, d - 0.5));
+    dvx = clamp(dvx, -vm(s.x - (cx - F)), vm(cx + F - s.x)); dvz = clamp(dvz, -vm(s.z - (cz - F)), vm(cz + F - s.z));
+    dvy = Math.min(dvy, Math.sqrt(2 * M.acc * 0.6 * Math.max(0, L.maxAlt - 0.3 - s.y)));
+  }
   /* wind drift: GPS hold cancels most; autopilots also compensate for it */
   const drift = M.drift + (s.phase === 'rth' ? 0.1 : 0);
   const wdx = wind.x * drift, wdz = wind.z * drift;
