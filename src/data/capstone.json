@@ -1,0 +1,471 @@
+{
+ "_source": "PSO_Capstone_Report_UPDATED.docx — Group 7A, SZABIST Hyderabad. Every 'quote' field is a substring of reference/capstone/report_extracted.txt (checked by test/capstone.test.js).",
+ "report": {
+  "title": "Enhancing Customer Experience & Restructuring Fuel Retail Experience at Pakistan State Oil Through Digital Marketing Frameworks",
+  "group": "Group 7A",
+  "university": "SZABIST University, Hyderabad Campus",
+  "members": [
+   "Saqlain Ali",
+   "Balach Mastoi",
+   "Arisha Arif",
+   "Shan-e-Zainab",
+   "Sania Sohail"
+  ],
+  "supervisor": "Dr. Mehwish Jaweed",
+  "client": "Pakistan State Oil Company Limited",
+  "clientRep": "Mr. Tahir Nawaz, Commercial Sales Territory Manager",
+  "sampleN": 100
+ },
+ "stats": {
+  "storeRarelyNever": {
+   "value": 43,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "visit the store rarely or never",
+   "quote": "while 43% visit rarely or never"
+  },
+  "storeEveryTrip": {
+   "value": 14,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "visit the store on every trip",
+   "quote": "Only 14% visit the store on every trip"
+  },
+  "noLeaveVehicle": {
+   "value": 37,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "of non-visitors don't want to leave the vehicle",
+   "quote": "not wanting to leave the vehicle (37%)"
+  },
+  "storeUnattractive": {
+   "value": 33,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "of non-visitors find the store not attractive",
+   "quote": "the store being not attractive (33%)"
+  },
+  "nfrToSat": {
+   "value": 0.353,
+   "unit": "β",
+   "section": "4.13",
+   "n": 100,
+   "label": "Non-fuel retail engagement → satisfaction (H6), p < .001",
+   "quote": "NFR -> CS | 0.353"
+  },
+  "fqtToBr": {
+   "value": 0.442,
+   "unit": "β",
+   "section": "4.13",
+   "n": 100,
+   "label": "Fuel quality & trust → brand reputation (H1), p < .001",
+   "quote": "Fuel Quality & Trust has a strong, significant positive effect on Brand Reputation (β = 0.442"
+  },
+  "chooseQuality": {
+   "value": 48,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "choose PSO for fuel quality & trust",
+   "quote": "fuel quality and trust (48%)"
+  },
+  "chooseLocation": {
+   "value": 44,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "choose PSO for location / route",
+   "quote": "location/route convenience (44%)"
+  },
+  "chooseLoyalty": {
+   "value": 5,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "choose PSO for loyalty rewards",
+   "quote": "Only 5% are drawn by loyalty rewards"
+  },
+  "chooseShopStop": {
+   "value": 3,
+   "unit": "%",
+   "section": "4.3",
+   "n": 100,
+   "label": "choose PSO for Shop Stop / non-fuel",
+   "quote": "3% by Shop Stop or other non-fuel services"
+  },
+  "competitorOil": {
+   "value": 57,
+   "unit": "%",
+   "section": "5.1",
+   "n": 100,
+   "label": "of PSO fuel customers buy a competitor's engine oil",
+   "quote": "57% of PSO fuel customers buy a competitor's engine oil"
+  },
+  "lubeTrustDriven": {
+   "value": 50,
+   "unit": "%",
+   "section": "4.11",
+   "n": 100,
+   "label": "PSO-lube use among trust-driven customers (not significant, p = .280)",
+   "quote": "fuel quality and trust (50%)"
+  },
+  "lubeLocationDriven": {
+   "value": 34,
+   "unit": "%",
+   "section": "4.11",
+   "n": 100,
+   "label": "PSO-lube use among location-driven customers (not significant, p = .280)",
+   "quote": "than among those who choose it for location (34%)"
+  },
+  "lubeChiP": {
+   "value": 0.28,
+   "unit": "p",
+   "section": "4.11",
+   "n": 100,
+   "label": "χ²(2) = 2.544, p = .280 — not statistically significant",
+   "quote": "χ²(2) = 2.544, p = .280"
+  },
+  "needWashrooms": {
+   "value": 46,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "say cleanliness & washrooms most need improvement",
+   "quote": "Cleanliness and washrooms is by far the area most in need of improvement (46%)"
+  },
+  "needStaff": {
+   "value": 19,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "staff service",
+   "quote": "staff service (19%)"
+  },
+  "needShopLayout": {
+   "value": 17,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "shop layout",
+   "quote": "shop layout (17%)"
+  },
+  "sq2Complaints": {
+   "value": 3.0,
+   "unit": "mean (1–5)",
+   "section": "4.4",
+   "n": 100,
+   "label": "PSO responds to complaints on social media/WhatsApp (SQ2) — lowest service item",
+   "quote": "complaint response on social media/WhatsApp (mean 3.00)"
+  },
+  "ev1Awareness": {
+   "value": 2.76,
+   "unit": "mean (1–5)",
+   "section": "4.4",
+   "n": 100,
+   "label": "knowledge of PSO EV-charging stations (EV1) — lowest item",
+   "quote": "EV-charging awareness (mean 2.76)"
+  },
+  "evLoungeWifi": {
+   "value": 30,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want AC lounges & Wi-Fi while charging",
+   "quote": "AC lounges with Wi-Fi (30%)"
+  },
+  "evCoffee": {
+   "value": 28,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want a coffee/snack bar while charging",
+   "quote": "a coffee/snack bar (28%)"
+  },
+  "wantGrabGo": {
+   "value": 29,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want Grab & Go snacks",
+   "quote": "Grab & Go snacks (29%)"
+  },
+  "wantHotFood": {
+   "value": 23,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want fresh hot food",
+   "quote": "fresh hot food (23%)"
+  },
+  "wantCarCare": {
+   "value": 18,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want emergency car-care items",
+   "quote": "Emergency car-care items (18%)"
+  },
+  "wantOwnBrand": {
+   "value": 16,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want PSO own-brand products",
+   "quote": "PSO own-brand products (16%)"
+  },
+  "wantCarWindow": {
+   "value": 9,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want car-window delivery",
+   "quote": "Car-window delivery | 9 | 9.0 | 9.0"
+  },
+  "wantMotoEssentials": {
+   "value": 5,
+   "unit": "%",
+   "section": "4.12",
+   "n": 100,
+   "label": "want motorcycle essentials",
+   "quote": "Motorcycle essentials | 5 | 5.0 | 5.0"
+  },
+  "digitalQR": {
+   "value": 35.4,
+   "unit": "% (valid)",
+   "section": "4.12",
+   "n": 96,
+   "label": "would use QR discounts at the pump",
+   "quote": "QR discounts at pump | 34 | 34.0 | 35.4"
+  },
+  "digitalApp": {
+   "value": 30.2,
+   "unit": "% (valid)",
+   "section": "4.12",
+   "n": 96,
+   "label": "would use a Fuel & Food app",
+   "quote": "Fuel & Food app | 29 | 29.0 | 30.2"
+  },
+  "digitalFastLane": {
+   "value": 21.9,
+   "unit": "% (valid)",
+   "section": "4.12",
+   "n": 96,
+   "label": "would use a Fast / VIP lane",
+   "quote": "Fast / VIP lane | 21 | 21.0 | 21.9"
+  },
+  "female": {
+   "value": 61,
+   "unit": "%",
+   "section": "4.2",
+   "n": 100,
+   "label": "of respondents were female",
+   "quote": "the sample was mostly female (61%)"
+  },
+  "age18to24": {
+   "value": 63,
+   "unit": "%",
+   "section": "4.2",
+   "n": 100,
+   "label": "aged 18–24",
+   "quote": "63% were aged 18-24"
+  },
+  "age25to34": {
+   "value": 25,
+   "unit": "%",
+   "section": "4.2",
+   "n": 100,
+   "label": "aged 25–34",
+   "quote": "a further 25% were 25-34"
+  },
+  "vehMotorcycle": {
+   "value": 25,
+   "unit": "%",
+   "section": "4.2",
+   "n": 100,
+   "label": "mainly ride a motorcycle",
+   "quote": "Motorcycle | 25 | 25.0 | 25.0"
+  },
+  "vehRickshaw": {
+   "value": 7,
+   "unit": "%",
+   "section": "4.2",
+   "n": 100,
+   "label": "mainly use a rickshaw",
+   "quote": "Rickshaw | 7 | 7.0 | 7.0"
+  },
+  "vehCar": {
+   "value": 63,
+   "unit": "%",
+   "section": "4.10",
+   "n": 100,
+   "label": "mainly drive a car",
+   "quote": "Car: 3.48 (n = 63)"
+  },
+  "serviceAgeP": {
+   "value": 0.039,
+   "unit": "p",
+   "section": "4.10",
+   "n": 100,
+   "label": "service & digital quality rated lower by 25–34s (ANOVA)",
+   "quote": "Station Service & Digital Quality (ANOVA p = .039"
+  },
+  "satMean": {
+   "value": 3.68,
+   "unit": "mean (1–5)",
+   "section": "4.4",
+   "n": 100,
+   "label": "overall satisfaction",
+   "quote": "Overall satisfaction is the highest-rated item (M = 3.68"
+  },
+  "satisfied": {
+   "value": 62,
+   "unit": "%",
+   "section": "4.4",
+   "n": 100,
+   "label": "satisfied or very satisfied",
+   "quote": "satisfied or very satisfied with PSO (62%)"
+  },
+  "neutral": {
+   "value": 31,
+   "unit": "%",
+   "section": "4.4",
+   "n": 100,
+   "label": "neutral — not unhappy, not yet enthusiastic",
+   "quote": "31% are neutral"
+  },
+  "dissatisfied": {
+   "value": 7,
+   "unit": "%",
+   "section": "4.4",
+   "n": 100,
+   "label": "dissatisfied",
+   "quote": "only 7% are dissatisfied"
+  },
+  "outlets": {
+   "value": 3663,
+   "unit": "outlets",
+   "section": "1.4",
+   "label": "PSO retail outlets nationwide (9MFY26)",
+   "quote": "Retail outlets: 3,663"
+  },
+  "raastOutlets": {
+   "value": 102,
+   "unit": "outlets",
+   "section": "1.6",
+   "label": "outlets with Raast QR payments (9MFY26)",
+   "quote": "Raast QR payments at 102 outlets"
+  },
+  "evStations": {
+   "value": 9,
+   "unit": "stations",
+   "section": "1.6",
+   "label": "EV charging stations on the Karachi–Peshawar route (9MFY26)",
+   "quote": "9 EV charging stations along the Karachi-Peshawar route"
+  },
+  "shopStopsRemodelled": {
+   "value": 18,
+   "unit": "outlets",
+   "section": "1.4",
+   "label": "Shop Stop outlets remodelled in nine months",
+   "quote": "eighteen Shop Stop convenience outlets were remodeled"
+  },
+  "capexPlan": {
+   "value": 13,
+   "unit": "PKR bn",
+   "section": "1.4",
+   "label": "capital expenditure plan announced",
+   "quote": "A capital expenditure plan worth PKR 13 billion"
+  },
+  "solarTarget": {
+   "value": 1.5,
+   "unit": "MW",
+   "section": "1.6",
+   "label": "solar PV target at key terminals by end FY26 (PSORE)",
+   "quote": "1.5 MW of solar PV capacity"
+  },
+  "receivables": {
+   "value": 455,
+   "unit": "PKR bn",
+   "section": "1.3",
+   "label": "receivables as of 31 March 2026",
+   "quote": "approximately PKR 455 billion"
+  },
+  "sngplReceivables": {
+   "value": 310,
+   "unit": "PKR bn",
+   "section": "1.3",
+   "label": "of which from SNGPL",
+   "quote": "PKR 310 billion consisted of receivables from SNGPL"
+  },
+  "forecourtSeconds": {
+   "value": 200,
+   "unit": "s",
+   "section": "1.2",
+   "label": "the two hundred seconds a customer spends on a forecourt",
+   "quote": "the two hundred seconds a customer spends on a forecourt"
+  }
+ },
+ "recommendations": {
+  "a": {
+   "title": "Bring the store to the car",
+   "text": "Car-window delivery and order-ahead through a Fuel & Food app, starting with Grab & Go snacks and hot food.",
+   "section": "5.3",
+   "capex": "Medium",
+   "capexWhy": "App build and runner staffing; uses existing stores and POS.",
+   "quote": "Bring the store to the car"
+  },
+  "b": {
+   "title": "QR discounts at the pump",
+   "text": "QR discounts linked to Raast/PSO card payments, bundled with fuel + PSO engine-oil offers.",
+   "section": "5.3",
+   "capex": "Low",
+   "capexWhy": "Printed QR panels and Raast integration that PSO already has at 102 outlets.",
+   "quote": "Launch QR discounts at the pump"
+  },
+  "c": {
+   "title": "Make fuel quality visible",
+   "text": "Use fuel-quality trust as the core of the brand message: 'quality-tested today' displays, density checks on request and consistent communication.",
+   "section": "5.3",
+   "capex": "Low",
+   "capexWhy": "Signage and staff routine; hydrometer kits are already standard.",
+   "quote": "Use fuel-quality trust as the core of the brand message"
+  },
+  "d": {
+   "title": "A minimum washroom standard",
+   "text": "Minimum dealer standard for cleanliness and washrooms, checked through mystery audits and a QR feedback code in every washroom.",
+   "section": "5.3",
+   "capex": "Low",
+   "capexWhy": "Cleaning rota, QR stickers and audits; no construction at most sites.",
+   "quote": "Set a minimum dealer standard for cleanliness and washrooms"
+  },
+  "e": {
+   "title": "Answer complaints fast",
+   "text": "Fix social-media and WhatsApp complaint handling with a published response time (for example, within 24 hours).",
+   "section": "5.3",
+   "capex": "Low",
+   "capexWhy": "A ticketing workflow and staff time.",
+   "quote": "Fix social-media and WhatsApp complaint handling with a published response time"
+  },
+  "f": {
+   "title": "Promote the EV network",
+   "text": "Promote EV charging; pair it with AC lounges, Wi-Fi and a coffee bar at charging sites.",
+   "section": "5.3",
+   "capex": "High",
+   "capexWhy": "Chargers, grid connection and lounges — phase in at flagship sites.",
+   "quote": "Promote the EV-charging network"
+  },
+  "g": {
+   "title": "Cross-sell to convenience customers",
+   "text": "On-the-spot oil-change offers at the forecourt for location-driven customers.",
+   "section": "5.3",
+   "capex": "Medium",
+   "capexWhy": "Bay equipment and trained technicians at sites with space.",
+   "quote": "Target cross-selling at convenience-driven customers"
+  }
+ },
+ "disclaimer": "Student capstone concept by Group 7A, SZABIST Hyderabad, for Pakistan State Oil. Not an official PSO product. Prices and data marked SIMULATED are illustrative."
+}
