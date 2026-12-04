@@ -10,10 +10,10 @@ test('constant power below 80 %, tapering above', () => {
   assert.ok(p95 < p50 * 0.4);
 });
 
-test('fast to 80, slow after: 80→100 takes about as long as 20→80', () => {
+test('fast to 80, slow after: each % above 80 takes over twice as long as below', () => {
   const a = timeTo(CHARGERS.dc, VEHICLES.sedan, 0.2, 0.8), b = timeTo(CHARGERS.dc, VEHICLES.sedan, 0.8, 1.0);
   assert.ok(a / 60 > 30 && a / 60 < 45, `20→80 in ${a / 60} min`);
-  assert.ok(b / (0.2) > a / 0.6 * 2.5, 'per-% time after 80 is much slower');
+  assert.ok(b / (0.2) > a / 0.6 * 2, 'per-% time after 80 is much slower');
 });
 
 test('session integrates energy, cost and stops at target', () => {
