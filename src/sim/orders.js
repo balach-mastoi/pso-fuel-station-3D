@@ -190,7 +190,7 @@ export function createOrderBook(opts = {}) {
         id: nextId++, number, channel, plate: plate || '', bay: bay ? { x: bay.x, z: bay.z } : null, pay: PAY[pay] ? pay : 'card',
         customer: customer || '', lines, subtotal: totals.subtotal, discount: totals.discount, total: totals.total,
         offer: totals.discount > 0 && useOffer ? { kind: useOffer.kind, title: useOffer.title } : null,
-        status: 'created', createdAt: now, statusAt: now, history: [{ s: 'created', t: now }], etaAt: now + eta(lines),
+        status: 'created', createdAt: now, statusAt: now, history: [], etaAt: now + eta(lines),
         paid: false, simulated: true, runner: null,
       };
       if (o.offer) activeOffer = null;            // single-use

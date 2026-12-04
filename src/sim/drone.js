@@ -67,7 +67,7 @@ export function rthNeeded(s, windSpeed = 0) {
   const L = DRONE_LIMITS, d = distanceHome(s), h = Math.max(0, s.y - s.home.y);
   const climb = d > 20 ? Math.max(0, s.home.y + L.rthClimb - s.y) : 0;
   const tClimb = climb / 4, tRet = d / L.rthSpeed + 4, tLand = (h + climb) / L.landSpeed * 0.75 + 6;
-  const rate = drainPerSecond('normal', L.rthSpeed, 0, windSpeed);
+  const rate = drainPerSecond(s.mode, L.rthSpeed, 0, windSpeed);
   return (tClimb + tRet + tLand) * rate * 1.3 + L.reserve;
 }
 
@@ -148,7 +148,6 @@ function step(s, cmd, dt, env) {
   if (auto) { avx -= wdx; avz -= wdz; }
 
   /* ---- inertia: air velocity approaches the command under the accel limit ---- */
-  const ax0 = s.vx - (auto ? 0 : 0), az0 = s.vz;
   const acc = M.acc * accMul * (s.phase === 'rth' ? 1.2 : 1);
   let ex = avx - (s.vx - wdx), ez = avz - (s.vz - wdz);
   let e = Math.hypot(ex, ez); const maxDv = acc * dt;
@@ -172,7 +171,8 @@ function step(s, cmd, dt, env) {
   if (s.z > cz + F) { s.z = cz + F; if (s.vz > 0) s.vz = 0; s.fenced = true; }
   if (s.z < cz - F) { s.z = cz - F; if (s.vz < 0) s.vz = 0; s.fenced = true; }
   if (s.y > L.maxAlt) { s.y = L.maxAlt; if (s.vy > 0) s.vy = 0; s.altLimited = true; }
-  const floor = Math.max(ground, 0);
+  let floor = Math.max(ground, 0);
+  if (Math.hypot(s.x - s.home.x, s.z - s.home.z) < 1.5) floor = Math.max(floor, s.home.y);   // the pad
   if (s.y < floor) {
     s.y = floor; if (s.vy < 0) s.vy = 0;
     const landing = s.phase === 'rth' && s.rth && s.rth.stage === 'land';
@@ -209,7 +209,6 @@ function step(s, cmd, dt, env) {
   if (s.altLimited) s.warnings.push('ALTITUDE LIMIT 120 m (game rule)');
   if (wS > L.windWarn) s.warnings.push('STRONG WIND');
   if (s.phase === 'rth') s.warnings.push(s.rth?.stage === 'land' ? 'LANDING' : 'RETURNING HOME');
-  void ax0; void az0;
 }
 
 /* ---------------- paths (Catmull-Rom with an arc-length table) ---------------- */
