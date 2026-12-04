@@ -143,9 +143,12 @@ function step(s, cmd, dt, env) {
 
   /* soft limits: brake in time for the geofence and the ceiling */
   {
-    const F = L.fence, a = M.acc * 0.8, cx = L.centre.x, cz = L.centre.z, vm = (d) => Math.sqrt(2 * a * Math.max(0, d - 0.5));
+    const F = L.fence, a = M.acc * 0.45, cx = L.centre.x, cz = L.centre.z, vm = (d) => Math.sqrt(2 * a * Math.max(0, d - 0.5));
     dvx = clamp(dvx, -vm(s.x - (cx - F)), vm(cx + F - s.x)); dvz = clamp(dvz, -vm(s.z - (cz - F)), vm(cz + F - s.z));
+    const wantUp = dvy > 0.05;
     dvy = Math.min(dvy, Math.sqrt(2 * M.acc * 0.6 * Math.max(0, L.maxAlt - 0.3 - s.y)));
+    s.nearCeiling = wantUp && s.y > L.maxAlt - 1.5;
+    s.nearFence = Math.abs(s.x - cx) > F - 1.5 || Math.abs(s.z - cz) > F - 1.5;
   }
   /* wind drift: GPS hold cancels most; autopilots also compensate for it */
   const drift = M.drift + (s.phase === 'rth' ? 0.1 : 0);
@@ -211,8 +214,8 @@ function step(s, cmd, dt, env) {
   /* ---- warnings ---- */
   if (s.battery < L.critical) s.warnings.push('CRITICAL BATTERY');
   else if (s.battery < L.lowWarn) s.warnings.push('LOW BATTERY');
-  if (s.fenced) s.warnings.push('GEOFENCE — district boundary');
-  if (s.altLimited) s.warnings.push('ALTITUDE LIMIT 120 m (game rule)');
+  if (s.fenced || s.nearFence) s.warnings.push('GEOFENCE — district boundary');
+  if (s.altLimited || s.nearCeiling) s.warnings.push('ALTITUDE LIMIT 120 m (game rule)');
   if (wS > L.windWarn) s.warnings.push('STRONG WIND');
   if (s.phase === 'rth') s.warnings.push(s.rth?.stage === 'land' ? 'LANDING' : 'RETURNING HOME');
 }
