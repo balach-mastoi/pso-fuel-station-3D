@@ -33,8 +33,10 @@ export const SITE = {
 
   /* ---- gates (in the frontage setback z -65..-55) ---- */
   gates: {
-    in:  { x: 74,  z: -60, width: 10, gantryZ: -58, heading: 'south' },
-    out: { x: -59, z: -60, width: 8,  gantryZ: -58, heading: 'north' },
+    /* screen: the large LED recognition screen (C7 draws it; C4 builds the gantry/pylon it sits on).
+       face = direction its front points (unit xz). Drivers entering head south, leaving head north. */
+    in:  { x: 74,  z: -60, width: 10, gantryZ: -58, heading: 'south', screen: { x: 80.6, y: 3.3, z: -55.5, w: 3.0, h: 1.7, face: [0, -1] } },
+    out: { x: -59, z: -60, width: 8,  gantryZ: -58, heading: 'north', screen: { x: -64.4, y: 3.3, z: -62.5, w: 3.0, h: 1.7, face: [0, 1] } },
   },
   frontage: { z0: -65, z1: -56 },               // landscaped setback with low hedges
   pylon: { x: 64, z: -61, h: 14 },              // price sign next to the IN gate

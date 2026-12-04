@@ -1,0 +1,14 @@
+# PROGRESS — PSO Future Forecourt V2
+
+State file for the swarm (§9). Updated by C0 after every milestone.
+
+| Milestone | Status | Notes |
+|---|---|---|
+| M0 Step 0 | in progress | repo, build, capstone.json (51 stats verified verbatim against the docx), site master plan, architecture, key map |
+| M1 Engine core + UI shell | in progress | renderer, PBR library with wetness hook, bloom/SMAA, tiers + Exhibition, HUD dock/prompt/status/toasts, layout check |
+| M2–M12 | swarm running | see docs/ARCHITECTURE.md for owners |
+
+## Inputs received
+- reference/v1/PSOFutureForecourt.html (V1, 1.88 MB) ✔
+- reference/capstone/PSO_Capstone_Report_UPDATED.docx ✔ (text in report_extracted.txt)
+- Six reference images: shown inline in chat only (not saved as files). Described in docs/REFERENCE_LOOK.md; logos traced to canvas vectors. Drop originals into assets/brand/ to embed them.
