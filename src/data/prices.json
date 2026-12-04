@@ -1,0 +1,18 @@
+{
+  "label": "indicative — OGRA-notified prices change fortnightly",
+  "densityNote": "Acceptable density bands from EN 228 (petrol, 720–775) and EN 590 (diesel, 820–845) at 15 °C, used as illustrative Euro 5 limits; readings shown in game are SIMULATED.",
+  "lookupDate": "2026-12-04",
+  "currency": "PKR",
+  "notes": "Premier (MS/petrol) and Hi-Cetane (HSD) follow the OGRA/Government notification effective 2 Dec 2026 as reported by Pakistani press (petrol Rs 310.00/L, HSD Rs 340.00/L; earlier 1 Dec report said HSD Rs 341). Hi-Octane (HOBC) is deregulated and set by the OMC; the figure here is an ILLUSTRATIVE estimate, not a published price. Not verified against an official OGRA PDF — treat all as indicative.",
+  "sources": [
+    "https://bolnews.com/business/ogra-notifies-new-fuel-prices-effective-december-2",
+    "https://mettisglobal.news/Diesel-price-drops-to-Rs340-petrol-remains-unchanged-65367",
+    "https://www.gari.pk/news/petrol-price-in-pakistan-today-1st-december-2026-5777/",
+    "https://pkrevenue.com/petrol-price-pakistan-reduced-december-1-2026/"
+  ],
+  "grades": [
+    { "id": "premier", "name": "Premier Euro 5", "short": "PREMIER", "fuel": "petrol (RON 92)", "rate": 310.00, "status": "indicative (notified)", "nozzle": "#00A65A", "density": { "min": 720, "max": 775, "typical": 742, "unit": "kg/m³ @15°C" } },
+    { "id": "hioctane", "name": "Hi-Octane Euro 5", "short": "HI-OCTANE", "fuel": "HOBC (RON 97)", "rate": 349.00, "status": "illustrative (deregulated)", "nozzle": "#12509E", "density": { "min": 720, "max": 775, "typical": 752, "unit": "kg/m³ @15°C" } },
+    { "id": "diesel", "name": "Hi-Cetane Diesel Euro 5", "short": "HI-CETANE", "fuel": "HSD", "rate": 340.00, "status": "indicative (notified)", "nozzle": "#1A1B1E", "density": { "min": 820, "max": 845, "typical": 836, "unit": "kg/m³ @15°C" } }
+  ]
+}
