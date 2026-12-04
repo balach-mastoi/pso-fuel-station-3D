@@ -125,8 +125,8 @@ export function playground(K, rng, Z) {
   const cx = (Z.x0 + Z.x1) / 2, cz = (Z.z0 + Z.z1) / 2, w = Z.x1 - Z.x0, d = Z.z1 - Z.z0;
   const floor = new THREE.PlaneGeometry(w, d).rotateX(-PI / 2); { const uv = floor.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * w / 4, uv.getY(i) * d / 4); }
   K.add(floor, 'pkRubber', cx, 0.035, cz);
-  for (const [ax, az, bx, bz] of [[Z.x0, Z.z0, Z.x1, Z.z0], [Z.x0, Z.z1, Z.x1, Z.z1], [Z.x0, Z.z0, Z.x0, Z.z1], [Z.x1, Z.z0, Z.x1, Z.z1]])
-    K.add(G.box(Math.abs(bx - ax) + 0.2, 0.12, Math.abs(bz - az) + 0.2), 'pkPaint', (ax + bx) / 2, 0.06, (az + bz) / 2, 0, 0, 0, Math.abs(bx - ax) > 0 ? 1 : 0.0001 + 0.15 / (0.2), 1, Math.abs(bz - az) > 0 ? 1 : 0.75, 0x3a6a2a);
+  for (const [bx, bz, bw, bd] of [[cx, Z.z0, w + 0.2, 0.15], [cx, Z.z1, w + 0.2, 0.15], [Z.x0, cz, 0.15, d], [Z.x1, cz, 0.15, d]])
+    K.add(G.box(bw, 0.12, bd), 'pkPaint', bx, 0.06, bz, 0, 0, 0, 1, 1, 1, 0x3a6a2a);
   /* swings: A-frame with two seats */
   const sx = Z.x0 + 3.2, sz = Z.z0 + 2.2;
   for (const sd of [-1, 1]) for (const lean of [-1, 1]) K.add(G.cyl(0.05, 0.05, 2.5, 6), 'pkPaint', sx + sd * 1.6, 1.18, sz + lean * 0.45, lean * 0.36, 0, 0, 1, 1, 1, COL.blue);
