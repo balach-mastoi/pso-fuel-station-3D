@@ -1,0 +1,8 @@
+{
+  "_note": "Non-survey facts shown in game. Each has a source. Survey statistics live only in capstone.json.",
+  "helpline": { "value": "0800-03000", "source": "PSO dispenser sticker in the user-supplied reference image 5 ('PSO Helpline 0800-03000 www.psopk.com')" },
+  "website": { "value": "psopk.com", "source": "same sticker" },
+  "fuelinkFeatures": { "value": ["Manage the account 24/7", "Track bills, reports and information", "Control fuel spending with card limits and card status", "Real-time alerts for fuel consumption", "Group and account-level views with key statistics and graphical analytics", "Apply for new or replacement cards", "Download current and historic bills", "Reports: payment, transaction, billing summary, card details, account details", "Six months of history", "DIGICASH for individuals"], "source": "Feature list given in the project brief for psopk.com/en/cards/fuelink (mirrored with simulated data)" },
+  "hyderabad": { "lat": 25.39, "lon": 68.37, "utc": 5, "climate": "Hot semi-arid (BWh/BSh border): hot dry summers with dust haze, short monsoon (Jul–Sep), mild winters with morning mist; annual rainfall roughly 150–200 mm (approximate, varies widely year to year).", "source": "General climatology; used qualitatively and in docs/SIM_MODELS.md with stated uncertainty" },
+  "trafficSide": { "value": "left", "source": "Pakistan drives on the left" }
+}
